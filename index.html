@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="az" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Hotel Ganja - Modern və Klassikanın Harmoniyası</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Classic) & Inter (Modern) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons for modern UI -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            DEFAULT: '#FDFBF7',
+                            dark: '#F5EFE6',
+                            light: '#FFFDF9'
+                        },
+                        brown: {
+                            light: '#C5A880',
+                            medium: '#8C6239',
+                            dark: '#4A321A',
+                            deep: '#2D1B0C'
+                        },
+                        gold: '#D4AF37'
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Modern-Classic Elegant Typography details */
+        .font-elegant {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .font-modern {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Subtle national patterns backdrop overlay */
+        .pattern-bg {
+            background-color: #FDFBF7;
+            background-image: radial-gradient(#8C6239 0.5px, transparent 0.5px), radial-gradient(#8C6239 0.5px, #FDFBF7 0.5px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            opacity: 0.03;
+        }
+
+        /* Luxury shadow styling */
+        .luxury-shadow {
+            box-shadow: 0 20px 40px -15px rgba(74, 50, 26, 0.12);
+        }
+    </style>
+</head>
+<body class="bg-cream font-sans text-brown-deep selection:bg-brown-light selection:text-white overflow-x-hidden">
+
+<!-- SVG Definitions for reusable National Motifs (Buta, Nar, Armudu) -->
+<svg class="hidden">
+    <!-- Beautiful Azerbaijani Buta Motif -->
+    <g id="motif-buta">
+        <path d="M25,45 C25,45 10,40 10,25 C10,12 22,5 30,5 C38,5 42,12 40,22 C38,30 31,35 34,42 C36,46 41,45 44,40 C47,35 48,25 45,15 C42,5 28,-2 18,2 C8,6 2,16 2,27 C2,40 15,48 25,45 Z" fill="currentColor"/>
+        <path d="M22,25 C24,21 28,21 29,24 C30,27 26,30 23,28 C20,26 20,28 18,25" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- Azerbaijani Pomegranate (Nar) Motif -->
+    <g id="motif-nar">
+        <path d="M25,42 C14,42 6,34 6,24 C6,14 15,7 21,7 C21,7 20,2 25,2 C30,2 29,7 29,7 C35,7 44,14 44,24 C44,34 36,42 25,42 Z" fill="currentColor"/>
+        <path d="M25,6 L25,12 M21,8 L23,12 M29,8 L27,12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="25" cy="24" r="3" class="text-cream-light" fill="currentColor"/>
+        <circle cx="18" cy="20" r="2" class="text-cream-light" fill="currentColor"/>
+        <circle cx="32" cy="20" r="2" class="text-cream-light" fill="currentColor"/>
+        <circle cx="20" cy="29" r="2.5" class="text-cream-light" fill="currentColor"/>
+        <circle cx="30" cy="29" r="2.5" class="text-cream-light" fill="currentColor"/>
+    </g>
+    <!-- Armudu Glass Motif -->
+    <g id="motif-armudu">
+        <path d="M12,5 L38,5 C38,5 35,15 35,20 C35,26 40,32 38,42 C36,46 14,46 12,42 C10,32 15,26 15,20 C15,15 12,5 12,5 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M10,45 L40,45" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <path d="M17,13 C22,15 28,15 33,13" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.6"/>
+        <path d="M18,37 C22,39 28,39 32,37" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.6"/>
+    </g>
+</svg>
+
+<!-- Top Bar with Info -->
+<div class="bg-brown-deep text-cream-light py-2 px-4 text-xs tracking-wider border-b border-brown-medium/20 font-modern">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+        <div class="flex items-center gap-4">
+            <span><i class="fa-solid fa-phone mr-1 text-brown-light"></i> +994 (22) 266-00-00</span>
+            <span><i class="fa-solid fa-envelope mr-1 text-brown-light"></i> info@nationalhotelganja.az</span>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="flex items-center gap-1"><i class="fa-solid fa-location-dot text-brown-light"></i> Gəncə, Azərbaycan</span>
+            <div class="h-3 w-[1px] bg-brown-medium/30"></div>
+            <div class="flex gap-2">
+                <a href="#" class="hover:text-brown-light transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-brown-light transition-colors"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Main Elegant Navigation -->
+<header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-brown-medium/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+        <!-- Logo Section -->
+        <a href="#" class="flex items-center gap-3 group">
+            <div class="w-10 h-10 text-brown-medium group-hover:text-gold transition-colors duration-300">
+                <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-buta"/></svg>
+            </div>
+            <div>
+                <span class="font-elegant text-2xl lg:text-3xl font-bold tracking-widest text-brown-dark block">NATIONAL</span>
+                <span class="font-modern text-[9px] tracking-[0.3em] text-brown-light uppercase block -mt-1">Hotel Ganja</span>
+            </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center gap-8 font-modern text-sm font-medium tracking-wide">
+            <a href="#otelimis" class="text-brown-dark hover:text-brown-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-brown-light hover:after:w-full after:transition-all">Otelimiz</a>
+            <a href="#qalereya" class="text-brown-dark hover:text-brown-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-brown-light hover:after:w-full after:transition-all">Qalereya</a>
+            <a href="#gence-tarixi" class="text-brown-dark hover:text-brown-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-brown-light hover:after:w-full after:transition-all">Gəncə Ruhu</a>
+            <a href="#reyler" class="text-brown-dark hover:text-brown-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-brown-light hover:after:w-full after:transition-all">Rəylər</a>
+            <a href="#faq" class="text-brown-dark hover:text-brown-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-brown-light hover:after:w-full after:transition-all">Sual-Cavab</a>
+        </nav>
+
+        <!-- CTA Action -->
+        <div class="hidden lg:flex items-center gap-4">
+            <a href="#rezervasiya" class="bg-brown-dark hover:bg-brown-medium text-cream px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 border border-gold/40 shadow-md hover:shadow-lg">
+                Otaq Rezerv Et
+            </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="md:hidden text-brown-dark p-2 focus:outline-none" aria-label="Menu aç">
+            <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream-dark border-t border-brown-medium/10 px-4 py-6 space-y-4 font-modern">
+        <a href="#otelimis" class="block text-brown-dark font-medium py-2 border-b border-brown-medium/5 hover:text-brown-light">Otelimiz</a>
+        <a href="#qalereya" class="block text-brown-dark font-medium py-2 border-b border-brown-medium/5 hover:text-brown-light">Qalereya</a>
+        <a href="#gence-tarixi" class="block text-brown-dark font-medium py-2 border-b border-brown-medium/5 hover:text-brown-light">Gəncə Ruhu</a>
+        <a href="#reyler" class="block text-brown-dark font-medium py-2 border-b border-brown-medium/5 hover:text-brown-light">Rəylər</a>
+        <a href="#faq" class="block text-brown-dark font-medium py-2 border-b border-brown-medium/5 hover:text-brown-light">Sual-Cavab</a>
+        <div class="pt-2">
+            <a href="#rezervasiya" class="block text-center bg-brown-dark text-cream py-3 rounded-full text-sm font-semibold uppercase tracking-wider">Otaq Rezerv Et</a>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section (Combining Modern Splendor and Ganja's Classical Soul) -->
+<section class="relative min-h-[90vh] flex items-center justify-center bg-brown-deep overflow-hidden">
+    <!-- Background Image Slider / Hero representation -->
+    <div class="absolute inset-0 z-0">
+        <img src="Screenshot 2026-06-15 at 16.42.29.jpg" alt="National Hotel Ganja Lobby" class="w-full h-full object-cover opacity-35 scale-105 transition-transform duration-[10s] ease-out" id="hero-bg">
+        <div class="absolute inset-0 bg-gradient-to-t from-brown-deep via-brown-deep/80 to-transparent"></div>
+    </div>
+
+    <!-- Subtle Golden National Ornaments Floating in Hero -->
+    <div class="absolute left-6 top-1/4 w-24 h-24 text-gold opacity-10 pointer-events-none animate-pulse">
+        <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-buta"/></svg>
+    </div>
+    <div class="absolute right-8 bottom-1/4 w-32 h-32 text-gold opacity-10 pointer-events-none animate-pulse" style="animation-delay: 2s;">
+        <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-nar"/></svg>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 max-w-5xl mx-auto px-4 text-center text-cream">
+        <!-- Beautiful Azerbaijani Border Decor Frame around pre-header -->
+        <div class="inline-flex items-center gap-3 px-6 py-2 border border-gold/40 rounded-full bg-brown-dark/40 backdrop-blur-sm mb-6">
+            <span class="w-2.5 h-2.5 bg-gold rounded-full animate-ping"></span>
+            <span class="text-xs tracking-[0.3em] uppercase text-cream-light font-medium">Gəncənin Premium Oteli</span>
+        </div>
+        
+        <!-- MAIN HIGHLIGHTED TAGLINE requested by user: "Ganjanin modern ve klassikasini birlesdiren otel" -->
+        <h1 class="font-elegant text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight mb-8 leading-tight">
+            Gəncənin <span class="text-gold italic">modern</span> və <span class="text-gold">klassikasını</span> birləşdirən otel
+        </h1>
+
+        <p class="max-w-2xl mx-auto text-base sm:text-lg text-cream-light/80 mb-10 leading-relaxed font-light font-modern">
+            Nizami yurdu qədim Gəncənin mərkəzində milli memarlıq incəlikləri ilə müasir lüksü bir araya gətirdik. Hər guşəsi incəsənət olan unikal bir otelçilik təcrübəsi.
+        </p>
+
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+            <a href="#otelimis" class="w-full sm:w-auto bg-gold hover:bg-yellow-600 text-brown-deep px-8 py-4 rounded-full font-bold uppercase text-xs tracking-widest transition-all duration-300 shadow-lg shadow-gold/20">
+                Kəşf Et
+            </a>
+            <a href="#qalereya" class="w-full sm:w-auto border border-cream-light/40 hover:border-cream bg-white/5 hover:bg-white/10 text-cream px-8 py-4 rounded-full font-bold uppercase text-xs tracking-widest transition-all duration-300">
+                Qalereyaya Bax
+            </a>
+        </div>
+    </div>
+
+    <!-- Floating Elegant Scroll Indicator -->
+    <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-cream-light/60 z-10">
+        <span class="text-[10px] tracking-widest uppercase font-modern">Aşağı Sürüşdür</span>
+        <div class="w-6 h-10 border-2 border-cream-light/30 rounded-full flex justify-center p-1">
+            <div class="w-1.5 h-3 bg-gold rounded-full animate-bounce"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Live Quick Reservation / Check-In widget -->
+<section id="rezervasiya" class="relative z-20 max-w-6xl mx-auto px-4 -mt-12">
+    <div class="bg-cream-dark border border-brown-light/30 rounded-2xl p-6 lg:p-8 luxury-shadow relative overflow-hidden">
+        <!-- Azerbaijani pattern borders -->
+        <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-gold via-brown-medium to-gold"></div>
+        <div class="absolute right-0 top-0 bottom-0 w-1 bg-gradient-to-b from-gold via-brown-medium to-gold"></div>
+        
+        <form class="grid grid-cols-1 md:grid-cols-4 gap-6 items-end relative z-10">
+            <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-brown-medium mb-2 font-modern"><i class="fa-solid fa-calendar-days mr-1"></i> Giriş Tarixi</label>
+                <input type="date" class="w-full bg-white border border-brown-light/20 rounded-lg p-3 text-brown-dark focus:ring-2 focus:ring-gold focus:outline-none">
+            </div>
+            <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-brown-medium mb-2 font-modern"><i class="fa-solid fa-calendar-days mr-1"></i> Çıxış Tarixi</label>
+                <input type="date" class="w-full bg-white border border-brown-light/20 rounded-lg p-3 text-brown-dark focus:ring-2 focus:ring-gold focus:outline-none">
+            </div>
+            <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-brown-medium mb-2 font-modern"><i class="fa-solid fa-user-group mr-1"></i> Qonaq Sayı</label>
+                <select class="w-full bg-white border border-brown-light/20 rounded-lg p-3 text-brown-dark focus:ring-2 focus:ring-gold focus:outline-none">
+                    <option>1 Böyük</option>
+                    <option selected>2 Böyük</option>
+                    <option>2 Böyük, 1 Uşaq</option>
+                    <option>Digər</option>
+                </select>
+            </div>
+            <div>
+                <button type="submit" onclick="event.preventDefault(); document.getElementById('success-booking').classList.remove('hidden')" class="w-full bg-brown-dark hover:bg-brown-medium text-cream py-3.5 rounded-lg font-bold uppercase text-xs tracking-widest transition-all duration-300 border border-gold/40">
+                    Mövcudluğu Yoxla
+                </button>
+            </div>
+        </form>
+
+        <div id="success-booking" class="hidden mt-4 p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-lg flex items-center justify-between">
+            <span class="text-sm font-medium"><i class="fa-solid fa-circle-check mr-2"></i> Təbrik edirik! Seçdiyiniz tarixlər üzrə otaqlarımız mövcuddur. Satış şöbəmiz tezliklə əlaqə saxlayacaq.</span>
+            <button onclick="document.getElementById('success-booking').classList.add('hidden')" class="text-emerald-800 font-bold hover:text-emerald-900">&times;</button>
+        </div>
+    </div>
+</section>
+
+<!-- Detailed About section combining Modern and Classic concept -->
+<section id="otelimis" class="py-20 lg:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            
+            <!-- Beautiful Image Composition emphasizing the luxury structure in the photographs -->
+            <div class="relative space-y-4">
+                <div class="relative rounded-2xl overflow-hidden luxury-shadow group">
+                    <img src="Screenshot 2026-06-15 at 16.43.31.jpg" alt="National Hotel Ganja Lobby & Escalator" class="w-full h-[350px] sm:h-[450px] object-cover transition-transform duration-700 group-hover:scale-105">
+                    <!-- National overlay decor -->
+                    <div class="absolute bottom-4 left-4 bg-cream/90 backdrop-blur-sm p-4 rounded-xl border border-gold/20 max-w-xs">
+                        <p class="font-elegant text-lg font-bold text-brown-dark">Möhtəşəm Lobi</p>
+                        <p class="font-modern text-xs text-brown-medium">Müasir memarlıq və beynəlxalq otelçilik standartları bir məkanda.</p>
+                    </div>
+                </div>
+                
+                <!-- Secondary offset image in lobby reception -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="rounded-xl overflow-hidden shadow-md h-40">
+                        <img src="Screenshot 2026-06-15 at 16.41.46.jpg" alt="Reception detail" class="w-full h-full object-cover">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md h-40">
+                        <img src="Screenshot 2026-06-15 at 16.42.20.jpg" alt="Beautiful wall patterns in corridor" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content details introducing the premium service & Azerbaijani touch -->
+            <div>
+                <!-- Custom SVG divider with Nar/Pomegranate motif representing Ganja's heritage -->
+                <div class="flex items-center gap-2 mb-4 text-gold">
+                    <svg class="w-8 h-8"><use href="#motif-buta"/></svg>
+                    <div class="h-[1px] w-12 bg-gold"></div>
+                    <span class="text-xs uppercase tracking-widest text-brown-medium font-semibold">Tarixi və Müasirliyi Hiss Edin</span>
+                </div>
+
+                <h2 class="font-elegant text-3xl sm:text-5xl font-bold text-brown-dark mb-6 leading-tight">
+                    Müasir Otelçiliyin <br><span class="text-brown-light italic">Yeni Azərbaycan Fəlsəfəsi</span>
+                </h2>
+
+                <p class="text-brown-medium text-base leading-relaxed mb-6 font-light">
+                    <strong>National Hotel Ganja</strong> Azərbaycanın ən qədim və zəngin mədəniyyətə malik şəhərlərindən olan Gəncədə qonaqlarına misilsiz bir səyahət təcrübəsi təqdim edir. Otelimiz modern arxitekturası, nəfis dizayn detalları və Gəncənin tarixi klassik ruhunu birləşdirən zərif bəzəkləri ilə seçilir.
+                </p>
+
+                <!-- Modern Hotelier Reviews Built-in highlight / Bizim rəyimiz -->
+                <blockquote class="border-l-4 border-gold pl-4 my-6 italic text-brown-dark bg-cream-dark p-4 rounded-r-xl">
+                    "Otelçilik sadəcə gecələmək deyil; bu, yerli mədəniyyəti, qonaqpərvərliyi və müasir komfortu eyni anda ruhən yaşatmaq sənətidir. Biz, National Hotel Ganja olaraq Gəncənin tarixi mirasını lüks xidmətlə gələcəyə daşıyırıq."
+                    <cite class="block text-right text-xs font-bold uppercase tracking-wider text-brown-medium mt-2 not-italic">— Hotelçilik Rəhbərliyi</cite>
+                </blockquote>
+
+                <!-- Dynamic facts badge list with customized icons -->
+                <div class="grid grid-cols-2 gap-6 mt-8">
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-brown-medium shrink-0">
+                            <svg class="w-6 h-6"><use href="#motif-armudu"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-elegant text-base font-bold text-brown-dark">Milli Qonaqpərvərlik</h4>
+                            <p class="text-xs text-brown-medium/80">Sizi hər zaman isti Gəncə çayı və şirniyyatları ilə qarşılayırıq.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-full bg-cream-dark flex items-center justify-center text-brown-medium shrink-0">
+                            <i class="fa-solid fa-bell-concierge text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-elegant text-base font-bold text-brown-dark">Premium Komfort</h4>
+                            <p class="text-xs text-brown-medium/80">Ən müasir texnologiyalar və otaq avtomatlaşdırma sistemləri.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Interactive Immersive Gallery showcasing user screenshots in elegant custom card formats -->
+<section id="qalereya" class="py-20 bg-cream-dark relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="w-12 h-12 mx-auto text-gold mb-3">
+                <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-nar"/></svg>
+            </div>
+            <h2 class="font-elegant text-3xl sm:text-5xl font-bold text-brown-dark">Möhtəşəm İnteryerimiz</h2>
+            <div class="w-24 h-[1px] bg-gold mx-auto my-4"></div>
+            <p class="text-brown-medium font-light text-sm sm:text-base">
+                Otelin hər guşəsində Azərbaycanın zəngin ornamentləri, işıqlı atriumlar, şık restoranlar və rahatlığı təmin edən geniş koridorlar zərif şəkildə birləşmişdir.
+            </p>
+        </div>
+
+        <!-- Grid of high-quality screenshots with elegant labels -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Gallery Item 1 -->
+            <div class="bg-cream rounded-2xl overflow-hidden luxury-shadow group flex flex-col h-full border border-brown-light/10">
+                <div class="relative overflow-hidden h-64 shrink-0">
+                    <img src="Screenshot 2026-06-15 at 16.42.47.jpg" alt="Sky View Atrium Ceiling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-brown-deep/80 text-cream text-[10px] uppercase tracking-widest px-3 py-1 rounded-full backdrop-blur-sm font-semibold">Atrium & Göy Üzü</span>
+                </div>
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-elegant text-xl font-bold text-brown-dark mb-2">Sonsuz Göy Atriumu</h3>
+                        <p class="text-xs text-brown-medium/90 font-light leading-relaxed">Otelimizin mərkəzində təbii işıqla və xüsusi göy üzü simulyasiyası ilə bəzədilmiş geniş tavan, ruhunuzu dincəldəcək bir atmosfer təqdim edir.</p>
+                    </div>
+                    <div class="border-t border-brown-light/10 pt-4 mt-4 flex justify-between items-center text-brown-medium text-xs font-semibold">
+                        <span><i class="fa-solid fa-expand mr-1 text-gold"></i> 4-cü mərtəbə</span>
+                        <span class="text-gold">Klassik-Modern</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="bg-cream rounded-2xl overflow-hidden luxury-shadow group flex flex-col h-full border border-brown-light/10">
+                <div class="relative overflow-hidden h-64 shrink-0">
+                    <img src="Screenshot 2026-06-15 at 16.43.12.jpg" alt="Restaurant and Bar Area" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-brown-deep/80 text-cream text-[10px] uppercase tracking-widest px-3 py-1 rounded-full backdrop-blur-sm font-semibold">Restoran & Şərq Barı</span>
+                </div>
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-elegant text-xl font-bold text-brown-dark mb-2">"National" Fine-Dining Restoranı</h3>
+                        <p class="text-xs text-brown-medium/90 font-light leading-relaxed">Həm Gəncənin milli ləzzətlərini, həm də beynəlxalq gurme təamları dadacağınız, xüsusi dizayn edilmiş işıqlandırmalı zərif mebel ansamblı.</p>
+                    </div>
+                    <div class="border-t border-brown-light/10 pt-4 mt-4 flex justify-between items-center text-brown-medium text-xs font-semibold">
+                        <span><i class="fa-solid fa-wine-glass mr-1 text-gold"></i> Şəki & Gəncə Şərabları</span>
+                        <span class="text-gold">Şık Restoran</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="bg-cream rounded-2xl overflow-hidden luxury-shadow group flex flex-col h-full border border-brown-light/10">
+                <div class="relative overflow-hidden h-64 shrink-0">
+                    <img src="Screenshot 2026-06-15 at 16.42.20.jpg" alt="Corridor with national panel doors" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-brown-deep/80 text-cream text-[10px] uppercase tracking-widest px-3 py-1 rounded-full backdrop-blur-sm font-semibold">Milli Koridorlar</span>
+                </div>
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-elegant text-xl font-bold text-brown-dark mb-2">Milli Ornamentli Dəhlizlər</h3>
+                        <p class="text-xs text-brown-medium/90 font-light leading-relaxed">Otaqlarımıza aparan hər bir dəhliz, divarlarındakı Azərbaycanın unikal xalça elementləri və qədim naxışlar sayəsində canlı muzeyi xatırladır.</p>
+                    </div>
+                    <div class="border-t border-brown-light/10 pt-4 mt-4 flex justify-between items-center text-brown-medium text-xs font-semibold">
+                        <span><i class="fa-solid fa-paint-roller mr-1 text-gold"></i> Butalı İncəsənət</span>
+                        <span class="text-gold">Milli Naxış</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="bg-cream rounded-2xl overflow-hidden luxury-shadow group flex flex-col h-full border border-brown-light/10">
+                <div class="relative overflow-hidden h-64 shrink-0">
+                    <img src="Screenshot 2026-06-15 at 16.41.46.jpg" alt="Reception close-up" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-brown-deep/80 text-cream text-[10px] uppercase tracking-widest px-3 py-1 rounded-full backdrop-blur-sm font-semibold">Qəbul Şöbəsi</span>
+                </div>
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-elegant text-xl font-bold text-brown-dark mb-2">Qızılı Həndəsi Resepşn</h3>
+                        <p class="text-xs text-brown-medium/90 font-light leading-relaxed">İsti qarşılanma ilə başlayan lüks təcrübə. Arxa divardakı möhtəşəm klassik saatlar, qızılı həndəsi işləməli resepşn masası ilə birləşir.</p>
+                    </div>
+                    <div class="border-t border-brown-light/10 pt-4 mt-4 flex justify-between items-center text-brown-medium text-xs font-semibold">
+                        <span><i class="fa-solid fa-clock mr-1 text-gold"></i> 24/7 Xidmət</span>
+                        <span class="text-gold">Lüks Qarşılanma</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 5 -->
+            <div class="bg-cream rounded-2xl overflow-hidden luxury-shadow group flex flex-col h-full border border-brown-light/10">
+                <div class="relative overflow-hidden h-64 shrink-0">
+                    <img src="Screenshot 2026-06-15 at 16.43.31.jpg" alt="Main Hall and escalator" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-brown-deep/80 text-cream text-[10px] uppercase tracking-widest px-3 py-1 rounded-full backdrop-blur-sm font-semibold">Ana Zal</span>
+                </div>
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-elegant text-xl font-bold text-brown-dark mb-2">İşıqlı və Geniş Lobby Hall</h3>
+                        <p class="text-xs text-brown-medium/90 font-light leading-relaxed">Eskalator və zərif qızılı naxışlı mərmər döşəmələrin modernliyi, yaşıl və krem tonlu rahat divanlarla tamamlanaraq sakitləşdirici bir mühit yaradır.</p>
+                    </div>
+                    <div class="border-t border-brown-light/10 pt-4 mt-4 flex justify-between items-center text-brown-medium text-xs font-semibold">
+                        <span><i class="fa-solid fa-leaf mr-1 text-gold"></i> Yaşıl Guşələr</span>
+                        <span class="text-gold">Modern Arxitektura</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 6 -->
+            <div class="bg-cream rounded-2xl overflow-hidden luxury-shadow group flex flex-col h-full border border-brown-light/10">
+                <div class="relative overflow-hidden h-64 shrink-0">
+                    <img src="Screenshot 2026-06-15 at 16.42.29.jpg" alt="Grand reception perspective" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-brown-deep/80 text-cream text-[10px] uppercase tracking-widest px-3 py-1 rounded-full backdrop-blur-sm font-semibold">Dizayn Detalları</span>
+                </div>
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-elegant text-xl font-bold text-brown-dark mb-2">Geniş Perspektivli Lobi</h3>
+                        <p class="text-xs text-brown-medium/90 font-light leading-relaxed">Klassik rəsm əsərləri, qızılı çilçıraqlar və dəbli firuzəyi divanların möhtəşəm kontrastı otelimizin estetikasını tam şəkildə ortaya qoyur.</p>
+                    </div>
+                    <div class="border-t border-brown-light/10 pt-4 mt-4 flex justify-between items-center text-brown-medium text-xs font-semibold">
+                        <span><i class="fa-solid fa-couch mr-1 text-gold"></i> Komfortlu Zonalar</span>
+                        <span class="text-gold">Dizayn Harmoniyası</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Ganja City Heritage / History, Gastronomy, and Fascinating Facts Section -->
+<section id="gence-tarixi" class="py-20 relative overflow-hidden bg-cream">
+    <!-- Overlayed national watermark decoration -->
+    <div class="absolute -right-16 top-10 w-96 h-96 text-brown-light/5 pointer-events-none">
+        <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-buta"/></svg>
+    </div>
+    <div class="absolute -left-16 bottom-10 w-96 h-96 text-brown-light/5 pointer-events-none">
+        <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-nar"/></svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-gold font-elegant text-xl italic block mb-2">Bura Gəncədir!</span>
+            <h2 class="font-elegant text-3xl sm:text-5xl font-bold text-brown-dark">Şərqin İncisi və Nizami Yurdu</h2>
+            <div class="w-24 h-[1px] bg-gold mx-auto my-4"></div>
+            <p class="text-brown-medium font-light text-sm sm:text-base">
+                Qədim tariximizi, ağızda əriyən məşhur şirniyyatlarımızı və heyranedici təbiət möcüzələrimizi kəşf edin. Otelimiz sizə bu dəyərlərə toxunma imkanı verir.
+            </p>
+        </div>
+
+        <!-- 3 Pillars Grid: History, Cuisine, Attractions with specific Azerbaijani details -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Pillar 1: History -->
+            <div class="bg-cream-dark p-8 rounded-2xl border border-brown-light/20 relative group hover:bg-brown-deep hover:text-cream transition-all duration-500">
+                <div class="text-gold mb-6 group-hover:text-cream transition-colors">
+                    <i class="fa-solid fa-landmark text-4xl"></i>
+                </div>
+                <h3 class="font-elegant text-2xl font-bold text-brown-dark group-hover:text-gold mb-4 transition-colors">Şanlı Gəncə Tarixi</h3>
+                <ul class="space-y-3 text-sm text-brown-medium group-hover:text-cream-light/90 transition-colors font-light">
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Nizami Gəncəvi:</strong> Şərq fəlsəfəsinin ən böyük zirvəsi olan Nizami Gəncəvinin doğulduğu qədim torpaq.</li>
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Gəncə Qalası:</strong> Şəhərin qəhrəmanlıq simvolu olan tarixi qala qapıları və Şah Abbas Məscidi.</li>
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Klassik Qırmızı Kərpiclər:</strong> Gəncənin özünəməxsus memarlıq üslubu sayılan tarixi qırmızı kərpic binaları.</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 2: Cuisine (Yeməklər) -->
+            <div class="bg-cream-dark p-8 rounded-2xl border border-brown-light/20 relative group hover:bg-brown-deep hover:text-cream transition-all duration-500">
+                <div class="text-gold mb-6 group-hover:text-cream transition-colors">
+                    <svg class="w-12 h-12"><use href="#motif-armudu"/></svg>
+                </div>
+                <h3 class="font-elegant text-2xl font-bold text-brown-dark group-hover:text-gold mb-4 transition-colors">Zəngin Gəncə Mətbəxi</h3>
+                <ul class="space-y-3 text-sm text-brown-medium group-hover:text-cream-light/90 transition-colors font-light">
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Gəncə Paxlavası:</strong> Mis məcməyilərdə, fındıq və heyva yarpağının təbii rəngi ilə bişən əsl kulinariya incisi.</li>
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Gəncə Dovğası:</strong> İçərisinə xüsusi Gəncə nanəsi və dağ göyərtiləri qatılan unikal dad.</li>
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Şah Plovu:</strong> Otelimizin baş aşpazından qızılı dəm almış zəfəranlı düyü və quzu ətindən ləzzət şöləni.</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 3: Fascinating Facts -->
+            <div class="bg-cream-dark p-8 rounded-2xl border border-brown-light/20 relative group hover:bg-brown-deep hover:text-cream transition-all duration-500">
+                <div class="text-gold mb-6 group-hover:text-cream transition-colors">
+                    <i class="fa-solid fa-wand-magic-sparkles text-4xl"></i>
+                </div>
+                <h3 class="font-elegant text-2xl font-bold text-brown-dark group-hover:text-gold mb-4 transition-colors">Maraqlı Faktlar</h3>
+                <ul class="space-y-3 text-sm text-brown-medium group-hover:text-cream-light/90 transition-colors font-light">
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Göygöl və Maralgöl:</strong> 1139-cu ildə baş verən zəlzələ nəticəsində Kəpəz dağının uçması ilə yaranmış təbiət cənnəti.</li>
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Butulka Ev:</strong> Gəncədə minlərlə şüşə butulkadan inşa edilmiş məşhur tarixi bina.</li>
+                    <li><strong class="font-semibold text-brown-dark group-hover:text-cream">Xan Bağı:</strong> Qafqazın ən qədim və nəhəng ağaclarına ev sahibliyi edən parkı.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Guest Reviews (Qonaqların rəyləri) Section - with capability to add new interactive user feedback on the spot! -->
+<section id="reyler" class="py-20 bg-cream-dark relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="w-12 h-12 mx-auto text-gold mb-3">
+                <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-buta"/></svg>
+            </div>
+            <h2 class="font-elegant text-3xl sm:text-5xl font-bold text-brown-dark">Qonaqlarımızın Rəyləri</h2>
+            <div class="w-24 h-[1px] bg-gold mx-auto my-4"></div>
+            <p class="text-brown-medium font-light text-sm sm:text-base">
+                National Hotel Ganja-da qonaq olmuş və unudulmaz anlar yaşamış dəyərli ziyarətçilərimizin səmimi fikirləri.
+            </p>
+        </div>
+
+        <!-- Masonry-style Grid of Reviews -->
+        <div id="reviews-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            
+            <!-- Review 1 -->
+            <div class="bg-cream p-8 rounded-2xl luxury-shadow border border-brown-light/10 relative">
+                <div class="flex items-center gap-1 text-gold mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-sm text-brown-medium italic font-light leading-relaxed mb-6">
+                    "Gəncəyə iş səfəri zamanı qaldım. Otelin lobisindəki o klassik naxışlar və modern dizaynın harmoniyası məni heyran etdi. Tavanındakı sonsuz səma effekti isə insana tam rahatlıq bəxş edir. Restoranda yediyim Gəncə Paxlavası inanılmaz idi!"
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-brown-light text-cream rounded-full flex items-center justify-center font-bold text-sm">
+                        AŞ
+                    </div>
+                    <div>
+                        <h4 class="font-elegant text-base font-bold text-brown-dark">Anar Şərifov</h4>
+                        <span class="text-xs text-brown-medium/75">Bakı, Azərbaycan</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-cream p-8 rounded-2xl luxury-shadow border border-brown-light/10 relative">
+                <div class="flex items-center gap-1 text-gold mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-sm text-brown-medium italic font-light leading-relaxed mb-6">
+                    "I was amazed by the blend of modern convenience with traditional Azerbaijani designs. The corridors are painted with national motifs that look like museum pieces. Excellent hospitality and great location near Ganja landmarks!"
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-brown-medium text-cream rounded-full flex items-center justify-center font-bold text-sm">
+                        EK
+                    </div>
+                    <div>
+                        <h4 class="font-elegant text-base font-bold text-brown-dark">Elizabeth Krause</h4>
+                        <span class="text-xs text-brown-medium/75">Münhen, Almaniya</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-cream p-8 rounded-2xl luxury-shadow border border-brown-light/10 relative">
+                <div class="flex items-center gap-1 text-gold mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-sm text-brown-medium italic font-light leading-relaxed mb-6">
+                    "Ailəlikcə Göygölü ziyarət etdikdən sonra bu oteldə qonaq olduq. Resepşndakı o qızılı naxışlı masa və bizi qarşılayan personalın gülərüzlüyü möhtəşəm idi. Otaqlar geniş, təmiz və çox komfortludur."
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-brown-dark text-cream rounded-full flex items-center justify-center font-bold text-sm">
+                        LƏ
+                    </div>
+                    <div>
+                        <h4 class="font-elegant text-base font-bold text-brown-dark">Leyla Əliyeva</h4>
+                        <span class="text-xs text-brown-medium/75">Sumqayıt, Azərbaycan</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Interactive Form to submit a new review -->
+        <div class="bg-cream border border-brown-light/20 rounded-2xl p-6 lg:p-10 max-w-4xl mx-auto luxury-shadow">
+            <h3 class="font-elegant text-2xl lg:text-3xl font-bold text-brown-dark text-center mb-2">Təcrübənizi Bizimlə Bölüşün</h3>
+            <p class="text-xs text-brown-medium text-center mb-8">Rəyiniz bizim üçün dəyərlidir. Bura qeyd etdiyiniz rəy dərhal yuxarıda görünəcəkdir.</p>
+            
+            <form id="add-review-form" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-brown-medium mb-2 font-modern">Adınız və Soyadınız</label>
+                        <input type="text" id="reviewer-name" required class="w-full bg-cream-dark border border-brown-light/20 rounded-lg p-3 text-brown-dark focus:ring-2 focus:ring-gold focus:outline-none" placeholder="Məs. Elnur Məmmədov">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-brown-medium mb-2 font-modern font-semibold">Gəldiyiniz Şəhər / Ölkə</label>
+                        <input type="text" id="reviewer-city" required class="w-full bg-cream-dark border border-brown-light/20 rounded-lg p-3 text-brown-dark focus:ring-2 focus:ring-gold focus:outline-none" placeholder="Məs. Gəncə, Azərbaycan">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-brown-medium mb-2 font-modern">Qiymətləndirmə (Ulduz)</label>
+                    <select id="reviewer-rating" class="w-full bg-cream-dark border border-brown-light/20 rounded-lg p-3 text-brown-dark focus:ring-2 focus:ring-gold focus:outline-none">
+                        <option value="5">⭐⭐⭐⭐⭐ - Mükəmməl (5/5)</option>
+                        <option value="4">⭐⭐⭐⭐ - Çox Yaxşı (4/5)</option>
+                        <option value="3">⭐⭐⭐ - Orta (3/5)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-brown-medium mb-2 font-modern">Rəyiniz</label>
+                    <textarea id="reviewer-text" required rows="4" class="w-full bg-cream-dark border border-brown-light/20 rounded-lg p-3 text-brown-dark focus:ring-2 focus:ring-gold focus:outline-none" placeholder="Otelimiz və xidmətlərimiz haqqında fikirlərinizi yazın..."></textarea>
+                </div>
+
+                <div class="text-center">
+                    <button type="submit" class="bg-brown-dark hover:bg-brown-medium text-cream px-10 py-4 rounded-full font-bold uppercase text-xs tracking-widest transition-all duration-300 border border-gold/40 shadow-md">
+                        Rəyi Göndər
+                    </button>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ (Tez-tez verilən suallar) Section -->
+<section id="faq" class="py-20 bg-cream relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        
+        <div class="text-center mb-16">
+            <div class="w-12 h-12 mx-auto text-gold mb-3">
+                <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-armudu"/></svg>
+            </div>
+            <h2 class="font-elegant text-3xl sm:text-5xl font-bold text-brown-dark">Bununla bağlı tez-tez verilən suallar</h2>
+            <div class="w-24 h-[1px] bg-gold mx-auto my-4"></div>
+            <p class="text-brown-medium font-light text-sm">
+                National Hotel Ganja haqqında ən çox maraqlandıran sualların cavabları.
+            </p>
+        </div>
+
+        <!-- Accordions -->
+        <div class="space-y-4">
+            
+            <!-- FAQ 1 -->
+            <div class="border border-brown-light/20 rounded-xl bg-cream-dark overflow-hidden transition-all duration-300">
+                <button class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none group" onclick="toggleFaq(this)">
+                    <span class="font-elegant text-lg font-bold text-brown-dark group-hover:text-brown-medium transition-colors">Oteldə giriş (Check-in) və çıxış (Check-out) saatları neçədir?</span>
+                    <span class="text-gold text-lg transition-transform duration-300"><i class="fa-solid fa-plus"></i></span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6">
+                    <p class="pb-5 text-sm text-brown-medium font-light leading-relaxed">
+                        National Hotel Ganja-da giriş saatı 14:00-dan başlayır, çıxış saatı isə növbəti gün saat 12:00-a qədərdir. Erkən giriş və ya gec çıxış istəkləri otelin otaq doluluq vəziyyətinə əsasən öncədən razılaşdırıla bilər.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="border border-brown-light/20 rounded-xl bg-cream-dark overflow-hidden transition-all duration-300">
+                <button class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none group" onclick="toggleFaq(this)">
+                    <span class="font-elegant text-lg font-bold text-brown-dark group-hover:text-brown-medium transition-colors">Oteldə milli və beynəlxalq yeməklər təklif olunurmu?</span>
+                    <span class="text-gold text-lg transition-transform duration-300"><i class="fa-solid fa-plus"></i></span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6">
+                    <p class="pb-5 text-sm text-brown-medium font-light leading-relaxed">
+                        Bəli, restoranımızda xüsusi olaraq Gəncənin regional mətbəxi (Gəncə Paxlavası, Şah Plovu, Gəncə Dovğası) ilə yanaşı, peşəkar aşpazlarımız tərəfindən hazırlanan klassik Avropa və Asiya mətbəxinin ən gözəl nümunələri də təqdim olunur.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="border border-brown-light/20 rounded-xl bg-cream-dark overflow-hidden transition-all duration-300">
+                <button class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none group" onclick="toggleFaq(this)">
+                    <span class="font-elegant text-lg font-bold text-brown-dark group-hover:text-brown-medium transition-colors">Otelin yerləşdiyi mövqe Gəncənin mərkəzinə yaxındırmı?</span>
+                    <span class="text-gold text-lg transition-transform duration-300"><i class="fa-solid fa-plus"></i></span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6">
+                    <p class="pb-5 text-sm text-brown-medium font-light leading-relaxed">
+                        Bəli, National Hotel Ganja şəhərin tam mərkəzində, Xan Bağı, Şah Abbas Məscidi və digər əsas tarixi abidələrə çox yaxın məsafədə yerləşir. Göygöl Milli Parkına getmək üçün otelimizdən xüsusi turlar təşkil edilir.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="border border-brown-light/20 rounded-xl bg-cream-dark overflow-hidden transition-all duration-300">
+                <button class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none group" onclick="toggleFaq(this)">
+                    <span class="font-elegant text-lg font-bold text-brown-dark group-hover:text-brown-medium transition-colors">Otaq qiymətlərinə səhər yeməyi daxildirmi?</span>
+                    <span class="text-gold text-lg transition-transform duration-300"><i class="fa-solid fa-plus"></i></span>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6">
+                    <p class="pb-5 text-sm text-brown-medium font-light leading-relaxed">
+                        Bəli, bütün otaq sifarişlərinə zəngin çeşidli və yerli təbii kənd məhsulları ilə hazırlanan "Açıq Büfe" səhər yeməyi daxildir. Səhər yeməyi hər gün saat 07:00 - 10:30 arası əsas restoranımızda verilir.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Premium Footer decorated with Gold motifs -->
+<footer class="bg-brown-deep text-cream pt-16 pb-8 border-t-2 border-gold relative overflow-hidden">
+    <!-- Traditional watermark in corner -->
+    <div class="absolute right-0 bottom-0 w-64 h-64 text-gold opacity-[0.02] pointer-events-none">
+        <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-buta"/></svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12 relative z-10">
+        
+        <!-- Column 1: Brand & Logo -->
+        <div class="space-y-4">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-8 h-8 text-gold">
+                    <svg class="w-full h-full" viewBox="0 0 50 50"><use href="#motif-buta"/></svg>
+                </div>
+                <div>
+                    <span class="font-elegant text-xl font-bold tracking-widest text-cream block">NATIONAL</span>
+                    <span class="font-modern text-[8px] tracking-[0.3em] text-gold uppercase block -mt-1">Hotel Ganja</span>
+                </div>
+            </a>
+            <p class="text-xs text-cream-light/70 leading-relaxed font-light font-modern">
+                Milli qonaqpərvərlik ənənələrini ən müasir texnologiyalar və rahatlıqla birləşdirən eksklüziv otel təcrübəsi.
+            </p>
+            <div class="flex gap-3 text-gold text-lg pt-2">
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-telegram"></i></a>
+            </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+            <h4 class="font-elegant text-lg font-bold text-gold mb-4 tracking-wider">Faydalı Keçidlər</h4>
+            <ul class="space-y-2 text-xs text-cream-light/80 font-modern font-light">
+                <li><a href="#otelimis" class="hover:text-gold transition-colors">Otelimiz Haqqında</a></li>
+                <li><a href="#qalereya" class="hover:text-gold transition-colors">Foto Qalereya</a></li>
+                <li><a href="#gence-tarixi" class="hover:text-gold transition-colors">Gəncə Rəhbəri</a></li>
+                <li><a href="#reyler" class="hover:text-gold transition-colors">Ziyarətçi Rəyləri</a></li>
+                <li><a href="#faq" class="hover:text-gold transition-colors">Sual-Cavab</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div>
+            <h4 class="font-elegant text-lg font-bold text-gold mb-4 tracking-wider">Əlaqə</h4>
+            <ul class="space-y-3 text-xs text-cream-light/80 font-modern font-light">
+                <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-location-dot text-gold mt-0.5"></i>
+                    <span>Atatürk Prospekti 45, Gəncə şəhəri, Azərbaycan</span>
+                </li>
+                <li class="flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-gold"></i>
+                    <span>+994 (22) 266-00-00</span>
+                </li>
+                <li class="flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-gold"></i>
+                    <span>info@nationalhotelganja.az</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Newsletter & Azerbaijani Symbol -->
+        <div class="space-y-4">
+            <h4 class="font-elegant text-lg font-bold text-gold mb-4 tracking-wider">Xəbərlərə Abunə Ol</h4>
+            <p class="text-[11px] text-cream-light/70 font-light">Xüsusi endirimlər və yeniliklərdən ilk siz xəbərdar olun.</p>
+            <form class="flex gap-2" onsubmit="event.preventDefault(); alert('E-poçt ünvanınız qeydə alındı!')">
+                <input type="email" placeholder="E-poçtunuz" required class="bg-brown-dark border border-gold/30 rounded-lg px-3 py-2 text-xs text-cream focus:outline-none focus:border-gold w-full">
+                <button type="submit" class="bg-gold hover:bg-yellow-600 text-brown-deep px-3 rounded-lg text-xs font-bold transition-colors"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+            <div class="flex items-center gap-3 text-gold/30 pt-2">
+                <svg class="w-10 h-10"><use href="#motif-nar"/></svg>
+                <svg class="w-10 h-10"><use href="#motif-buta"/></svg>
+                <svg class="w-10 h-10"><use href="#motif-armudu"/></svg>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom copyrights and standard terms -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-cream-light/10 text-center text-[11px] text-cream-light/50 font-modern">
+        <p>&copy; 2026 National Hotel Ganja. Bütün hüquqlar qorunur. Müasirlik və Klassikanın Vəhdəti.</p>
+    </div>
+</footer>
+
+<script>
+    // Mobile menu toggle logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on clicking any link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+    });
+
+    // Custom FAQ Accordion trigger
+    function toggleFaq(btn) {
+        const parent = btn.parentElement;
+        const answer = btn.nextElementSibling;
+        const icon = btn.querySelector('span i');
+
+        // Check if currently open
+        const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+
+        // Close all first for classic accordion feel
+        document.querySelectorAll('#faq .max-h-0, #faq div[style*="max-height"]').forEach(el => {
+            el.style.maxHeight = '0px';
+            const itemBtn = el.previousElementSibling;
+            if (itemBtn) {
+                const itemIcon = itemBtn.querySelector('span i');
+                if (itemIcon) {
+                    itemIcon.className = 'fa-solid fa-plus';
+                }
+            }
+        });
+
+        if (!isOpen) {
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+            icon.className = 'fa-solid fa-minus';
+        } else {
+            answer.style.maxHeight = '0px';
+            icon.className = 'fa-solid fa-plus';
+        }
+    }
+
+    // Interactive Review Addition logic
+    const reviewForm = document.getElementById('add-review-form');
+    const reviewsContainer = document.getElementById('reviews-container');
+
+    reviewForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('reviewer-name').value;
+        const city = document.getElementById('reviewer-city').value;
+        const text = document.getElementById('reviewer-text').value;
+        const ratingVal = parseInt(document.getElementById('reviewer-rating').value);
+
+        // Generate gold stars
+        let starsHtml = '';
+        for (let i = 0; i < ratingVal; i++) {
+            starsHtml += '<i class="fa-solid fa-star"></i>';
+        }
+
+        // Get initials
+        const initials = name.split(' ').map(n => n[0]).join('').toUpperCase().substring(0, 2) || 'Q';
+
+        // Create new element card
+        const newReview = document.createElement('div');
+        newReview.className = 'bg-cream p-8 rounded-2xl luxury-shadow border border-gold/20 relative animate-fade-in transition-all duration-500 scale-95 hover:scale-100';
+        newReview.innerHTML = `
+            <div class="flex items-center gap-1 text-gold mb-4">
+                ${starsHtml}
+            </div>
+            <p class="text-sm text-brown-medium italic font-light leading-relaxed mb-6">
+                "${text}"
+            </p>
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gold text-brown-deep rounded-full flex items-center justify-center font-bold text-sm">
+                    ${initials}
+                </div>
+                <div>
+                    <h4 class="font-elegant text-base font-bold text-brown-dark">${name}</h4>
+                    <span class="text-xs text-brown-medium/75">${city}</span>
+                </div>
+            </div>
+            <div class="absolute top-4 right-4 bg-emerald-100 text-emerald-800 text-[9px] font-bold px-2 py-0.5 rounded-full">Yeni Rəy</div>
+        `;
+
+        // Insert at the beginning of reviews list
+        reviewsContainer.insertBefore(newReview, reviewsContainer.firstChild);
+
+        // Reset form inputs and notify
+        reviewForm.reset();
+        
+        // Soft scrolling up to the new review card
+        newReview.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    // Custom background cyclical slideshow for Hero using provided screenshots to increase engagement
+    const heroBg = document.getElementById('hero-bg');
+    const slideshowImages = [
+        'Screenshot 2026-06-15 at 16.42.29.jpg',
+        'Screenshot 2026-06-15 at 16.43.31.jpg',
+        'Screenshot 2026-06-15 at 16.42.47.jpg'
+    ];
+    let bgIndex = 0;
+
+    setInterval(() => {
+        bgIndex = (bgIndex + 1) % slideshowImages.length;
+        heroBg.style.opacity = '0';
+        setTimeout(() => {
+            heroBg.src = slideshowImages[bgIndex];
+            heroBg.style.opacity = '0.35';
+        }, 800);
+    }, 7000);
+</script>
+</body>
+</html>
